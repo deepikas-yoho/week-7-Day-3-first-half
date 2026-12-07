@@ -1,0 +1,5 @@
+sentence-transformers
+rank_bm25
+numpy
+pytest
+openai        # optional: only for the LLM department detector
